@@ -1,16 +1,20 @@
- 
-
 # ICT Lab Portfolio 2026
-My first repository containing all lab task of semester 1.
-- **Name:** Hamaiza Eman 
-- **Registration No:** 2026-CE-89
-- **Semester:** 1
-## Contents 
- 
 
-- **MS Word :** lab task 1
-- **MS Excel :** lab task 2(i), 2(ii)
-- **Snap Programming :** lab task 3, 4(i), 4(ii), 5, 6
+My first repository containing all  \*\*lab tasks of\*\*  semester 1.
 
-## Tools Used 
+* **Name:** Hamaiza Eman
+* **Registration No:** 2026-CE-89
+* **Semester:** 1
+
+## Contents
+
+
+
+* **MS Word :** lab task 1
+* **MS Excel :** lab task 2(i), 2(ii)
+* **Snap Programming :** lab task 3, 4(i), 4(ii), 5, 6
+
+## Tools Used
+
 MS Word , MS Excel , Snap!, Git and GitHub
+
